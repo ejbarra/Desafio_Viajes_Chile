@@ -2,58 +2,58 @@
    VARIABLES de color para todo el sitio
  */
 :root {
-  --black: #000000;
-  --dark: #0a0a0a;
-  --cyan: #1abbdc;
-  --cyan-hover: #16a8c5;
-  --white: #ffffff;
+    --black: #000000;
+    --dark: #0a0a0a;
+    --cyan: #1abbdc;
+    --cyan-hover: #16a8c5;
+    --white: #ffffff;
 }
 
 html {
-  scroll-behavior: smooth;
+    scroll-behavior: smooth;
 
-  scroll-padding-top: 70px;
+    scroll-padding-top: 70px;
 }
 
 body {
-  font-family: "Montserrat", sans-serif;
-  font-weight: 400;
-  background-color: var(--black);
-  color: var(--white);
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    background-color: var(--black);
+    color: var(--white);
 }
 
 /*
    NAVBAR
  */
 .navbar-viajes {
-  background-color: rgba(0, 0, 0, 0.75);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
+    background-color: rgba(0, 0, 0, 0.75);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
 }
 
 .navbar-viajes .navbar-brand {
-  color: var(--white);
-  font-weight: 500;
-  letter-spacing: 0.5px;
+    color: var(--white);
+    font-weight: 500;
+    letter-spacing: 0.5px;
 }
 
 .navbar-viajes .nav-link {
-  color: var(--white);
-  font-size: 0.9rem;
-  margin: 0 0.5rem;
+    color: var(--white);
+    font-size: 0.9rem;
+    margin: 0 0.5rem;
 }
 
 .navbar-viajes .nav-link:hover,
 .navbar-viajes .nav-link:focus {
-  color: var(--cyan);
+    color: var(--cyan);
 }
 
 .navbar-viajes .navbar-toggler {
-  border-color: rgba(255, 255, 255, 0.5);
+    border-color: rgba(255, 255, 255, 0.5);
 }
 
 .navbar-viajes .navbar-toggler-icon {
-  filter: invert(1);
+    filter: invert(1);
 }
 
 /*
@@ -62,27 +62,115 @@ body {
    para que no se deformen
  */
 .carousel-img {
-  height: 90vh;
-  min-height: 400px;
-  object-fit: cover;
-  object-position: center;
+    height: 90vh;
+    min-height: 400px;
+    object-fit: cover;
+    object-position: center;
 }
 
 /*
    SECCION OSCURA (Quienes Somos, Destacados, Contacto)
  */
 .section-dark {
-  background-color: var(--black);
+    background-color: var(--black);
 }
 
 .section-dark h2 {
-  font-weight: 400;
-  letter-spacing: 3px;
-  font-size: 1rem;
+    font-weight: 400;
+    letter-spacing: 3px;
+    font-size: 1rem;
 }
 
 /* Icono cyan en la seccion ¿Quienes Somos? */
 .icono-info {
-  color: var(--cyan);
+    color: var(--cyan);
 }
 
+/*
+   CARDS DE DESTACADOS
+   Fondo cyan con texto blanco
+ */
+.card-cyan {
+    background-color: var(--cyan);
+    border-radius: 0;
+}
+
+.card-cyan .card-img-top {
+    border-radius: 0;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card-cyan .card-title {
+    font-size: 1rem;
+    font-weight: 400;
+    margin-bottom: 0.5rem;
+}
+
+/*
+   FORMULARIO
+   Inputs blancos sin borde redondeado para que matchen la maqueta
+ */
+#contacto .form-label {
+    font-size: 0.85rem;
+    margin-bottom: 0.25rem;
+}
+
+#contacto .form-control {
+    border: none;
+    background-color: var(--white);
+}
+
+#contacto .form-control:focus {
+    box-shadow: 0 0 0 0.2rem rgba(26, 187, 220, 0.25);
+    border-color: var(--cyan);
+}
+
+.footer-cyan {
+    background-color: var(--cyan);
+}
+
+.letter-spacing-1 {
+    letter-spacing: 2px;
+}
+
+.social-link {
+    font-size: 1.25rem;
+    transition: opacity 0.2s ease;
+}
+
+.social-link:hover {
+    opacity: 0.75;
+}
+
+/*
+   BOTON cyan
+ */
+.btn-cyan {
+    background-color: var(--cyan);
+    color: var(--white);
+    border: 1px solid var(--cyan);
+}
+
+.btn-cyan:hover,
+.btn-cyan:focus {
+    background-color: var(--cyan-hover);
+    color: var(--white);
+    border-color: var(--cyan-hover);
+}
+
+/*
+   AJUSTES RESPONSIVE
+ */
+@media (max-width: 767.98px) {
+    .carousel-img {
+        height: 50vh;
+        min-height: 280px;
+    }
+}
+
+/* La 3era imagen del carousel (pinguino) necesita mostrar
+ *  mas de la parte superior para que no se le corte la cabeza */
+.carousel-item:nth-child(3) .carousel-img {
+    object-position: center 10%;
+}
