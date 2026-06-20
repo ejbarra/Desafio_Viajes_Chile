@@ -53,3 +53,7 @@ viajes-chile/
 - Smooth scroll nativo vía CSS (`scroll-behavior: smooth`) con offset para el navbar fixed (`scroll-padding-top`).
 - Etiquetas semánticas HTML5 (`header`, `nav`, `main`, `section`, `article`, `footer`).
 - Variables CSS para la paleta de colores.
+
+## Demo
+
+GitHub pages: _(https://ejbarra.github.io/Desafio_Viajes_Chile/)_
