@@ -36,7 +36,7 @@ viajes-chile/
     ├── css/style.css
     ├── js/script.js
     └── img/
-        ├── viajes.svg          (logo)
+        ├── viajes.svg
         ├── carousel1.jpg
         ├── carousel2.jpg
         ├── carousel3.jpg
