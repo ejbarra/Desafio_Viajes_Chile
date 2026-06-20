@@ -1,0 +1,23 @@
+/*
+   VARIABLES de color para todo el sitio
+ */
+:root {
+  --black: #000000;
+  --dark: #0a0a0a;
+  --cyan: #1abbdc;
+  --cyan-hover: #16a8c5;
+  --white: #ffffff;
+}
+
+html {
+  scroll-behavior: smooth;
+
+  scroll-padding-top: 70px;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+  background-color: var(--black);
+  color: var(--white);
+}
