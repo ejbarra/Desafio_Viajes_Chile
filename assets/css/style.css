@@ -21,3 +21,68 @@ body {
   background-color: var(--black);
   color: var(--white);
 }
+
+/*
+   NAVBAR
+ */
+.navbar-viajes {
+  background-color: rgba(0, 0, 0, 0.75);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.navbar-viajes .navbar-brand {
+  color: var(--white);
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+.navbar-viajes .nav-link {
+  color: var(--white);
+  font-size: 0.9rem;
+  margin: 0 0.5rem;
+}
+
+.navbar-viajes .nav-link:hover,
+.navbar-viajes .nav-link:focus {
+  color: var(--cyan);
+}
+
+.navbar-viajes .navbar-toggler {
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+.navbar-viajes .navbar-toggler-icon {
+  filter: invert(1);
+}
+
+/*
+   CAROUSEL
+   Las imagenes ocupan altura completa con object-fit cover
+   para que no se deformen
+ */
+.carousel-img {
+  height: 90vh;
+  min-height: 400px;
+  object-fit: cover;
+  object-position: center;
+}
+
+/*
+   SECCION OSCURA (Quienes Somos, Destacados, Contacto)
+ */
+.section-dark {
+  background-color: var(--black);
+}
+
+.section-dark h2 {
+  font-weight: 400;
+  letter-spacing: 3px;
+  font-size: 1rem;
+}
+
+/* Icono cyan en la seccion ¿Quienes Somos? */
+.icono-info {
+  color: var(--cyan);
+}
+
